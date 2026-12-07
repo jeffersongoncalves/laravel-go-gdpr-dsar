@@ -2,6 +2,10 @@
 
 # Laravel Go GDPR DSAR
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-dsar?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-dsar/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-dsar/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-dsar/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-gdpr-dsar?style=flat-square)](LICENSE.md)
+
 GDPR data subject requests (Arts. 15 to 22) for [Laravel for Go](https://go.laravel.com): open a request, verify the requester, fulfil access and portability (a JSON export on a disk, Arts. 15 and 20) or erasure (the anonymization of [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy), Art. 17) on its own, answer the other rights by hand, track the one-month deadline and its one-time two-month extension (Art. 12(3)) and list overdue requests (`gdpr:dsar-overdue`). Models are declared on [laravel-go-gdpr](https://github.com/jeffersongoncalves/laravel-go-gdpr).
 
 Go port of [jeffersongoncalves/laravel-gdpr-dsar](https://github.com/jeffersongoncalves/laravel-gdpr-dsar).
